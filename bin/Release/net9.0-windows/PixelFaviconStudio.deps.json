@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "PixelFaviconStudio/1.0.0": {
+        "runtime": {
+          "PixelFaviconStudio.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PixelFaviconStudio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
